@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Safwaan Arif — Systems Administration &amp; Web Infrastructure Portfolio</title>
+    <style>
+      :root {
+        --bg: #faf9f6;
+        --surface: #ffffff;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #2b3a42;
+        --border: #d1d5db;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      a {
+        color: var(--accent);
+        font-weight: 600;
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #005fcc;
+        outline-offset: 2px;
+      }
+      header {
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 1.5rem;
+      }
+      .nav-bar {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+      }
+      .brand {
+        font-weight: 800;
+        font-size: 1.125rem;
+        text-decoration: none;
+      }
+      .profile-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem;
+      }
+      .hero {
+        margin-bottom: 2rem;
+      }
+      .eyebrow {
+        font-family: monospace;
+        font-size: 0.85rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        margin: 0 0 0.25rem;
+      }
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: 2rem;
+      }
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin: 1.5rem 0;
+      }
+      button {
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--accent);
+        background: var(--surface);
+        color: var(--accent);
+        font-weight: 600;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+      button[aria-pressed="true"] {
+        background: var(--accent);
+        color: #ffffff;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+      @media (min-width: 768px) {
+        .grid.two-col {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-left: 4px solid var(--accent);
+        border-radius: 6px;
+        padding: 1.25rem;
+      }
+      .badge {
+        display: inline-block;
+        font-family: monospace;
+        font-size: 0.75rem;
+        background: #eef2f6;
+        padding: 0.2rem 0.5rem;
+        border-radius: 4px;
+        margin-bottom: 0.5rem;
+      }
+      .card h2 {
+        margin: 0.25rem 0 0.5rem;
+        font-size: 1.15rem;
+      }
+      .card-links {
+        margin-top: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        font-size: 0.9rem;
+      }
+      .skills-box {
+        margin-top: 2.5rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 1.25rem;
+        border-radius: 6px;
+      }
+      footer {
+        max-width: 960px;
+        margin: 2rem auto 0;
+        padding: 1.5rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.875rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <a class="brand" href="index.html">Safwaan Arif</a>
+        <nav class="profile-links" aria-label="Profile and Resume Links">
+          <a href="https://github.com/safwaanarif" target="_blank" rel="noopener">GitHub (@safwaanarif)</a>
+          <a href="#resume-section">Résumé Summary</a>
+          <a href="https://github.com/safwaanarif/is117-brand-studio/blob/main/docs/career-research.md" target="_blank" rel="noopener">Career Research</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">B.S. Information Systems — NJIT</p>
+        <h1>Linux Systems Administration &amp; Web Infrastructure</h1>
+        <p>
+          Building reliable web interfaces, automated shell diagnostics, and
+          database-backed prototypes. All projects below distinguish completed
+          work from planned milestones.
+        </p>
+
+        <div class="controls" role="group" aria-label="Layout View Switcher">
+          <button type="button" id="btn-grid" aria-pressed="true">
+            Approach A: Project-First Grid
+          </button>
+          <button type="button" id="btn-list" aria-pressed="false">
+            Approach B: Stacked Case Study Flow
+          </button>
+        </div>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Featured Repositories</h2>
+        <div id="projects-container" class="grid two-col">
+          <article class="card">
+            <span class="badge">Individual Project · Active</span>
+            <h2>NULLSET Brand Studio</h2>
+            <p>
+              Restrained, spec-first white T-shirt storefront built with
+              semantic HTML, accessible WCAG contrast, and a planned Node.js
+              SQLite order backend.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/safwaanarif/is117-brand-studio" target="_blank" rel="noopener">Repository: safwaanarif/is117-brand-studio</a>
+              <a href="https://github.com/safwaanarif/is117-brand-studio/blob/main/SPEC.md#plan" target="_blank" rel="noopener">Read T-Shirt Plan (SPEC.md)</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="badge">Group Project · Co-Developer</span>
+            <h2>Exit Fresh — Car Care &amp; Scent Kit</h2>
+            <p>
+              <strong>My Contribution:</strong> Owning Version B storefront layout,
+              scent + refill selector, and simulated checkout/SQLite order
+              history alongside partner <code>@KonradSikorski5</code> (Version A).
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/KonradSikorski5/is117-group-business" target="_blank" rel="noopener">Shared Repo: KonradSikorski5/is117-group-business</a>
+              <a href="https://konradsikorski5.github.io/is117-group-business/plan" target="_blank" rel="noopener">Group Plan &amp; Work Split</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="badge">Portfolio &amp; Career Track · Active</span>
+            <h2>Portfolio &amp; Systems Infrastructure</h2>
+            <p>
+              Career exploration comparing Linux Systems Administrator and NOC
+              Technician roles, mapped to verifiable Bash and web diagnostics.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/safwaanarif/portfolio" target="_blank" rel="noopener">Repository: safwaanarif/portfolio</a>
+              <a href="https://github.com/safwaanarif/is117-brand-studio/blob/main/docs/portfolio-plan.md" target="_blank" rel="noopener">Portfolio Plan Documentation</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="resume-section" class="skills-box" aria-labelledby="resume-heading">
+        <h2 id="resume-heading">Technical Baseline &amp; Résumé Snapshot</h2>
+        <p>
+          <strong>Education:</strong> B.S. in Information Systems, New Jersey
+          Institute of Technology (NJIT).
+        </p>
+        <p>
+          <strong>Core Tools:</strong> Ubuntu Linux (VirtualBox), Bash Shell
+          Scripting, Git &amp; GitHub Workflows, HTML5/CSS3, JavaScript, Node.js,
+          SQLite, Playwright Accessibility Testing.
+        </p>
+        <p>
+          <em>Note:</em> LinkedIn profile link and downloadable PDF résumé are
+          scheduled additions for the final portfolio release; all current entries
+          reflect verified academic and lab coursework.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Safwaan Arif · IS117 Portfolio Build A/B · Hosted on GitHub Pages</p>
+    </footer>
+
+    <script>
+      const btnGrid = document.getElementById("btn-grid");
+      const btnList = document.getElementById("btn-list");
+      const container = document.getElementById("projects-container");
+
+      btnGrid.addEventListener("click", () => {
+        container.classList.add("two-col");
+        btnGrid.setAttribute("aria-pressed", "true");
+        btnList.setAttribute("aria-pressed", "false");
+      });
+
+      btnList.addEventListener("click", () => {
+        container.classList.remove("two-col");
+        btnList.setAttribute("aria-pressed", "true");
+        btnGrid.setAttribute("aria-pressed", "false");
+      });
+    </script>
+  </body>
+</html>
