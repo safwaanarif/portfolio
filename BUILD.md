@@ -19,11 +19,16 @@
 - **Classmate Peer Review:** Tracked in GitHub Issue #1 (`https://github.com/safwaanarif/portfolio/issues/1`) — requested an uncoached walkthrough to locate both projects, my group contribution, and my résumé across both layouts.
 - **AI Help Disclosure:** Gemini assisted with semantic HTML structure, responsive CSS Grid styling, `aria-pressed` toggle JavaScript, and this build record; all content, scope labels, and links were reviewed and verified manually on GitHub Pages.
 
-- ## Improve
+## Improve
 
 - **Review Date:** December 6, 2026
 - **Peer Feedback Issue:** https://github.com/safwaanarif/portfolio/issues/1
-- **What Was Found:** Walkthrough across Approach A (Project-First Grid) and Approach B (Stacked Flow) confirmed both case studies (*NULLSET* and *Exit Fresh*), my specific group contribution, the résumé snapshot, and all three separate repository links were findable, while surfacing my target Linux/NOC role and repo links directly in the top hero reduces scanning hesitation.
-- **Improvement Made & Commit:** Updated `index.html` hero summary to highlight my target entry-level Linux System Administrator / NOC Technician direction alongside direct links to all three repositories and my résumé snapshot (`Fixes #1`).
-- **Retest Verification:** Reloaded `https://safwaanarif.github.io/portfolio/` on desktop and mobile (`375px`) viewports across both Approach A and Approach B and verified all links and layout switches work cleanly.
-- **AI Help Disclosure:** Gemini assisted with copy clarity and documenting this section; all HTML edits and live GitHub Pages checks were verified manually.
+- **What Was Found:** Peer reviewer (`@KonradSikorski5`) completed an uncoached walkthrough across Approach A and Approach B:
+  - **Passed:** Found both case studies (*NULLSET* and *Exit Fresh*), my specific group build contribution (Version B, scent/refill picker, checkout), the web résumé section, and all three separate repository links with zero broken links or horizontal overflow on mobile.
+  - **Friction Points Flagged:** (1) Top hero title said *Linux Systems Administration & Web Infrastructure* instead of stating the exact target job title (*Entry-Level Linux System Administrator*); (2) the *Exit Fresh* card still read as in-progress without the merged Version B live link and inaccurately mentioned SQLite instead of browser `localStorage`; (3) LinkedIn profile link is not yet created and the résumé is a web summary section.
+- **Improvements Made & Commit:**
+  1. Updated the hero `<h1>` and intro in `index.html` to state **Entry-Level Linux System Administrator** clearly up front.
+  2. Updated the *Exit Fresh* case-study card to reflect merged/live status, added the live Version B link (`https://konradsikorski5.github.io/is117-group-business/store/b.html`), and corrected the storage description from SQLite to browser `localStorage` (`Fixes #1`).
+  3. Kept the LinkedIn status transparent (no fabricated profile link) while keeping the web résumé summary and all three repository links prominent.
+- **Retest Verification:** Reloaded `https://safwaanarif.github.io/portfolio/` on desktop and mobile (`375px`) viewports; confirmed the exact job title appears immediately at the top, the live Exit Fresh Version B link opens cleanly, and all repository links work.
+- **AI Help Disclosure:** Gemini assisted with copy edits and documenting this section; all HTML updates and live GitHub Pages checks were verified manually.
