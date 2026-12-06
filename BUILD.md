@@ -18,3 +18,12 @@
   3. **Accessibility & Mobile Check:** Verified `:focus-visible` outlines on header links and layout switcher buttons, and confirmed zero horizontal scrolling at `375px` mobile viewport width.
 - **Classmate Peer Review:** Tracked in GitHub Issue #1 (`https://github.com/safwaanarif/portfolio/issues/1`) — requested an uncoached walkthrough to locate both projects, my group contribution, and my résumé across both layouts.
 - **AI Help Disclosure:** Gemini assisted with semantic HTML structure, responsive CSS Grid styling, `aria-pressed` toggle JavaScript, and this build record; all content, scope labels, and links were reviewed and verified manually on GitHub Pages.
+
+- ## Improve
+
+- **Review Date:** December 6, 2026
+- **Peer Feedback Issue:** https://github.com/safwaanarif/portfolio/issues/1
+- **What Was Found:** Walkthrough across Approach A (Project-First Grid) and Approach B (Stacked Flow) confirmed both case studies (*NULLSET* and *Exit Fresh*), my specific group contribution, the résumé snapshot, and all three separate repository links were findable, while surfacing my target Linux/NOC role and repo links directly in the top hero reduces scanning hesitation.
+- **Improvement Made & Commit:** Updated `index.html` hero summary to highlight my target entry-level Linux System Administrator / NOC Technician direction alongside direct links to all three repositories and my résumé snapshot (`Fixes #1`).
+- **Retest Verification:** Reloaded `https://safwaanarif.github.io/portfolio/` on desktop and mobile (`375px`) viewports across both Approach A and Approach B and verified all links and layout switches work cleanly.
+- **AI Help Disclosure:** Gemini assisted with copy clarity and documenting this section; all HTML edits and live GitHub Pages checks were verified manually.
