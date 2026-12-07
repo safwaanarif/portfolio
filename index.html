@@ -6,13 +6,16 @@
     <title>Safwaan Arif — Systems Administration &amp; Web Infrastructure Portfolio</title>
     <style>
       :root {
-        --bg: #faf9f6;
-        --surface: #ffffff;
-        --text: #111827;
-        --muted: #4b5563;
-        --accent: #2b3a42;
-        --border: #d1d5db;
-      }
+     --bg: #f1f5f9;
+     --surface: #ffffff;
+     --text: #0f172a;
+     --muted: #475569;
+     --accent: #1d4ed8;
+     --accent-soft: #dbeafe;
+     --emerald: #047857;
+     --emerald-soft: #d1fae5;
+     --border: #cbd5e1;
+   }
       * {
         box-sizing: border-box;
       }
@@ -145,8 +148,54 @@
         border-top: 1px solid var(--border);
         font-size: 0.875rem;
         color: var(--muted);
-      }
-    </style>
+    }
+    header {
+      background: #0f172a;
+      color: #f8fafc;
+      border-bottom: 3px solid #1d4ed8;
+    }
+    header a, header .brand {
+      color: #f8fafc;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #f8fafc;
+      padding: 2rem;
+      border-radius: 12px;
+      border-left: 6px solid #38bdf8;
+    }
+    .hero p, .hero .eyebrow {
+      color: #cbd5e1;
+    }
+    .hero a {
+      color: #7dd3fc;
+    }
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.78rem;
+    }
+    .card {
+      border-top: 4px solid var(--accent);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
+    .card-links a {
+      display: inline-block;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      padding: 0.35rem 0.65rem;
+      border-radius: 6px;
+      margin: 0.2rem 0.25rem 0.2rem 0;
+      text-decoration: none;
+    }
+    .card-links a:hover {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+  </style>
   </head>
   <body>
     <header>
@@ -182,47 +231,46 @@
         <h2 id="projects-heading">Featured Repositories</h2>
         <div id="projects-container" class="grid two-col">
           <article class="card">
-            <span class="badge">Individual Project · Active</span>
-            <h2>NULLSET Brand Studio</h2>
-            <p>
-              Restrained, spec-first white T-shirt storefront built with
-              semantic HTML, accessible WCAG contrast, and a planned Node.js
-              SQLite order backend.
-            </p>
-            <div class="card-links">
-              <a href="https://github.com/safwaanarif/is117-brand-studio" target="_blank" rel="noopener">Repository: safwaanarif/is117-brand-studio</a>
-              <a href="https://github.com/safwaanarif/is117-brand-studio/blob/main/SPEC.md#plan" target="_blank" rel="noopener">Read T-Shirt Plan (SPEC.md)</a>
-            </div>
-          </article>
+          <span class="badge">Individual Project · Live Storefront</span>
+          <h2>NULLSET Brand Studio (White T-Shirt)</h2>
+          <p>
+            Restrained, spec-first white T-shirt storefront built with semantic HTML, accessible WCAG contrast, top quick-jump sizing, and browser <code>localStorage</code> order + version persistence.
+          </p>
+          <div class="card-links">
+            <a href="https://safwaanarif.github.io/is117-brand-studio/public/" target="_blank" rel="noopener">Live Store (Version A &amp; B)</a>
+            <a href="https://github.com/safwaanarif/is117-brand-studio/issues/14" target="_blank" rel="noopener">Peer Review Issue #14</a>
+            <a href="https://github.com/safwaanarif/is117-brand-studio/blob/main/SPEC.md#improve" target="_blank" rel="noopener">SPEC.md (#Improve)</a>
+            <a href="https://github.com/safwaanarif/is117-brand-studio" target="_blank" rel="noopener">Repository</a>
+          </div>
+        </article>
 
-         <article class="card">
-       <span class="badge">Group Project · Merged &amp; Live</span>
-       <h2>Exit Fresh – Car Care &amp; Scent Kit</h2>
-       <p>
-         <strong>My Contribution:</strong> Built Version B storefront layout,
-         scent + refill selector, and simulated checkout with browser
-         <code>localStorage</code> order history alongside partner
-         <code>@KonradSikorski5</code> (Version A).
-       </p>
-       <div class="card-links">
-         <a href="https://konradsikorski5.github.io/is117-group-business/store/b.html" target="_blank" rel="noopener">Live Storefront (Version B)</a>
-         <a href="https://github.com/KonradSikorski5/is117-group-business" target="_blank" rel="noopener">Shared Repo: KonradSikorski5/is117-group-business</a>
-         <a href="https://konradsikorski5.github.io/is117-group-business/plan" target="_blank" rel="noopener">Group Plan &amp; Work Split</a>
-       </div>
-     </article>
+        <article class="card">
+          <span class="badge" style="background: var(--emerald-soft); color: var(--emerald);">Group Project · Merged &amp; Live</span>
+          <h2>Exit Fresh – Car Care &amp; Scent Kit</h2>
+          <p>
+            <strong>My Contribution:</strong> Built Version B storefront layout, 3-scent + Unscented picker, refill pouch selector, and simulated checkout with browser <code>localStorage</code> order history alongside partner <code>@KonradSikorski5</code> (Version A).
+          </p>
+          <div class="card-links">
+            <a href="https://konradsikorski5.github.io/is117-group-business/store/b.html" target="_blank" rel="noopener">Live Store (My Version B)</a>
+            <a href="https://konradsikorski5.github.io/is117-group-business/store/a.html" target="_blank" rel="noopener">Live Store (Version A)</a>
+            <a href="https://konradsikorski5.github.io/is117-group-business/improve" target="_blank" rel="noopener">Group Improve Record</a>
+            <a href="https://github.com/KonradSikorski5/is117-group-business/issues/5" target="_blank" rel="noopener">Peer Review Issue #5</a>
+            <a href="https://github.com/KonradSikorski5/is117-group-business" target="_blank" rel="noopener">Shared Repo</a>
+          </div>
+        </article>
 
-          <article class="card">
-            <span class="badge">Portfolio &amp; Career Track · Active</span>
-            <h2>Portfolio &amp; Systems Infrastructure</h2>
-            <p>
-              Career exploration comparing Linux Systems Administrator and NOC
-              Technician roles, mapped to verifiable Bash and web diagnostics.
-            </p>
-            <div class="card-links">
-              <a href="https://github.com/safwaanarif/portfolio" target="_blank" rel="noopener">Repository: safwaanarif/portfolio</a>
-              <a href="https://github.com/safwaanarif/is117-brand-studio/blob/main/docs/portfolio-plan.md" target="_blank" rel="noopener">Portfolio Plan Documentation</a>
-            </div>
-          </article>
+        <article class="card">
+          <span class="badge">Portfolio &amp; Career Track · Live</span>
+          <h2>Portfolio &amp; Linux Systems Track</h2>
+          <p>
+            Hiring-manager-focused portfolio comparing grid vs. stacked layouts, documenting peer review fixes, and linking all three coursework repositories.
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/safwaanarif/portfolio/issues/1" target="_blank" rel="noopener">Peer Review Issue #1</a>
+            <a href="https://github.com/safwaanarif/portfolio/blob/main/BUILD.md#improve" target="_blank" rel="noopener">BUILD.md (#Improve)</a>
+            <a href="https://github.com/safwaanarif/portfolio" target="_blank" rel="noopener">Portfolio Repo</a>
+          </div>
+        </article>
         </div>
       </section>
 
