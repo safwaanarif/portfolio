@@ -274,6 +274,62 @@
         </div>
       </section>
 
+      <section aria-labelledby="articles-heading" style="margin-top: 2.5rem;">
+        <h2 id="articles-heading">Project Case-Study Articles</h2>
+
+        <article id="tshirt-article" class="card" style="margin-bottom: 1.5rem;">
+          <span class="badge">Final Product Article · T-Shirt Store</span>
+          <h3>NULLSET Brand Studio — White Crew-Neck T-Shirt</h3>
+          <p>
+            <strong>What I Built &amp; Why:</strong> Built a zero-distraction single-product storefront for remote engineers and students who want verifiable baseline specs without marketing fluff. Compared a spec-first layout (Version A) against an audience-story layout (Version B) and selected Version A as primary because shoppers reached size selection faster.
+          </p>
+          <p>
+            <strong>Peer Review &amp; What Changed:</strong> In uncoached walkthrough <a href="https://github.com/safwaanarif/is117-brand-studio/issues/14" target="_blank" rel="noopener">Issue #14</a>, reviewer <code>@KonradSikorski5</code> completed demo orders on both versions, verified empty-size and bad-email validation, and flagged two friction points: size buttons sat 2–3 mobile screens down, and reloading on Version B reset to Version A. I added a top <strong>"Pick your size &amp; checkout ↓"</strong> jump link (<code>#buy-panel</code>) and persisted the active version in browser <code>localStorage</code> alongside Demo Order History.
+          </p>
+          <div class="card-links">
+            <a href="https://safwaanarif.github.io/is117-brand-studio/public/" target="_blank" rel="noopener">Try Live Store (Version A &amp; B)</a>
+            <a href="https://github.com/safwaanarif/is117-brand-studio/issues/14" target="_blank" rel="noopener">Peer Review Issue #14</a>
+            <a href="https://github.com/safwaanarif/is117-brand-studio/blob/main/SPEC.md#improve" target="_blank" rel="noopener">Improve Record (SPEC.md)</a>
+            <a href="https://github.com/safwaanarif/is117-brand-studio" target="_blank" rel="noopener">View Source Code</a>
+          </div>
+        </article>
+
+        <article id="portfolio-article" class="card" style="margin-bottom: 1.5rem;">
+          <span class="badge">Final Product Article · Career Portfolio</span>
+          <h3>Entry-Level Linux System Administrator Portfolio</h3>
+          <p>
+            <strong>What I Built &amp; Why:</strong> Built a fast-scanning hiring-manager portfolio tailored to entry-level Linux System Administrator roles (informed by employer postings emphasizing log triage, shell diagnostics, and reproducible documentation). Implemented a layout toggle comparing a side-by-side grid (Approach A) against a stacked flow (Approach B), selecting Approach A as default so all three repositories appear above the fold.
+          </p>
+          <p>
+            <strong>Peer Review &amp; What Changed:</strong> In uncoached walkthrough <a href="https://github.com/safwaanarif/portfolio/issues/1" target="_blank" rel="noopener">Issue #1</a>, reviewer <code>@KonradSikorski5</code> noted the initial top headline was too broad and the Exit Fresh card still read as in-progress with SQLite instead of <code>localStorage</code>. I updated the hero headline to <strong>Entry-Level Linux System Administrator</strong>, linked the live merged Version B group storefront, corrected the storage note to browser <code>localStorage</code>, and kept LinkedIn status transparent.
+          </p>
+          <div class="card-links">
+            <a href="https://safwaanarif.github.io/portfolio/" target="_blank" rel="noopener">Try Live Portfolio</a>
+            <a href="https://github.com/safwaanarif/portfolio/issues/1" target="_blank" rel="noopener">Peer Review Issue #1</a>
+            <a href="https://github.com/safwaanarif/portfolio/blob/main/BUILD.md#improve" target="_blank" rel="noopener">Improve Record (BUILD.md)</a>
+            <a href="https://github.com/safwaanarif/portfolio" target="_blank" rel="noopener">View Source Code</a>
+          </div>
+        </article>
+
+        <article id="group-article" class="card" style="margin-bottom: 1.5rem;">
+          <span class="badge" style="background: var(--emerald-soft); color: var(--emerald);">Final Product Article · Group Business</span>
+          <h3>Exit Fresh — Car Care &amp; Scent Kit (Version B Contribution)</h3>
+          <p>
+            <strong>What I Built &amp; Reviewed:</strong> Working with partner <code>@KonradSikorski5</code> (who built Version A), I built the checklist-first <strong>Version B</strong> storefront (<code>store/b.html</code>), the 3-scent plus Unscented selector, the scent refill pouch option, and reloadable browser <code>localStorage</code> checkout across both versions. I also ran uncoached peer tests on Konrad's builds and verified partner-flow reload persistence after merging my pull request.
+          </p>
+          <p>
+            <strong>Peer Review &amp; What Changed:</strong> Across <a href="https://github.com/KonradSikorski5/is117-group-business/issues/5" target="_blank" rel="noopener">Issue #5</a> and our partner retest, we verified that selecting Unscented, adding a refill pouch, placing a demo order, and reloading preserves the exact order reference, items, and total across both Version A and Version B without horizontal overflow on mobile.
+          </p>
+          <div class="card-links">
+            <a href="https://konradsikorski5.github.io/is117-group-business/store/b.html" target="_blank" rel="noopener">Try My Version B Store</a>
+            <a href="https://konradsikorski5.github.io/is117-group-business/store/a.html" target="_blank" rel="noopener">Try Version A Store</a>
+            <a href="https://github.com/KonradSikorski5/is117-group-business/issues/5" target="_blank" rel="noopener">Peer Review Issue #5</a>
+            <a href="https://konradsikorski5.github.io/is117-group-business/improve" target="_blank" rel="noopener">Group Improve Record</a>
+            <a href="https://github.com/KonradSikorski5/is117-group-business" target="_blank" rel="noopener">View Source Code</a>
+          </div>
+        </article>
+      </section>
+
       <section id="resume-section" class="skills-box" aria-labelledby="resume-heading">
         <h2 id="resume-heading">Technical Baseline &amp; Resume Snapshot</h2>
         <p>
