@@ -195,6 +195,30 @@
       background: #1d4ed8;
       color: #ffffff;
     }
+    .hero-grid {
+     display: grid;
+     grid-template-columns: 1.4fr 1fr;
+     gap: 1.5rem;
+     align-items: center;
+   }
+   @media (max-width: 768px) {
+     .hero-grid {
+       grid-template-columns: 1fr;
+     }
+   }
+   .project-thumb {
+     margin: 0 0 1rem;
+     border-radius: 8px;
+     overflow: hidden;
+     border: 1px solid #cbd5e1;
+     background: #0f172a;
+   }
+   .project-thumb svg {
+     display: block;
+     width: 100%;
+     height: auto;
+   }
+      
   </style>
   </head>
   <body>
